@@ -4,7 +4,7 @@
 ## Code quality.
 
 Have a look at the [Programming Guidelines on Haskell
-Wiki][guidlines]. Use tools like [hlint][hlint].
+Wiki][guidelines]. Use tools like [hlint][hlint].
 
 ## Workflow for hacking on Raaz.
 
