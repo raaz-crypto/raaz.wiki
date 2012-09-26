@@ -20,10 +20,11 @@ change/rebase -i it. Please use experimental branch for RFC's
 
 ## Experimental branch.
 
-To facilitate collaboration, you may create an experimental branch. By
-convention any branch that starts with the name x- will be treated
-experimental. An experimental brach may be deleted, rebased or merged.
-However not rebasing/deleting should happen on the main branch.
+To facilitate collaboration, you may create and publish an
+experimental branch on the github repository. By convention any branch
+that starts with the name x- will be treated experimental. An
+experimental brach may be deleted, rebased, renamed or merged.
+However not rebasing/deleting should happen on the main branches.
 
 [guidelines]: <http://www.haskell.org/haskellwiki/Programming_guidelines>
 [hlint]: <http://community.haskell.org/~ndm/hlint/>
