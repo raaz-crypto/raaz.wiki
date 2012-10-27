@@ -22,9 +22,21 @@ change/rebase -i it. Please use experimental branch for RFC's
 
 To facilitate collaboration, you may create and publish an
 experimental branch on the github repository. By convention any branch
-that starts with the name x- will be treated experimental. An
+that starts with the name "x-" will be treated experimental. An
 experimental brach may be deleted, rebased, renamed or merged.
 However no rebasing/deleting should happen on the main branches.
+
+### The Experimental branch `x-merge`
+
+Recall that all package branches are to be merged to the master branch
+before release. The `x-merge` is the special experimental branch which
+is the merge of all the experimental package branches. In that sense
+it is the snap-shot of the latest commits (including the experimental
+ones) on the repository. The Travis CI system runs builds on this
+branch. On a release, the `master` usually catches up with `x-merge`.
+
+As the name suggests the `x-merge` branch can be deleted, rebased and
+modified as the other experimental branches progress.
 
 [guidelines]: <http://www.haskell.org/haskellwiki/Programming_guidelines>
 [hlint]: <http://community.haskell.org/~ndm/hlint/>
