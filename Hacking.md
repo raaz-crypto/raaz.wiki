@@ -1,6 +1,5 @@
 # Hacking on Raaz
 
-
 ## Code quality.
 
 Have a look at the [Programming Guidelines on Haskell
@@ -31,12 +30,20 @@ However no rebasing/deleting should happen on the main branches.
 Recall that all package branches are to be merged to the master branch
 before release. The `x-merge` is the special experimental branch which
 is the merge of all the experimental package branches. In that sense
-it is the snap-shot of the latest commits (including the experimental
-ones) on the repository. The Travis CI system runs builds on this
-branch. On a release, the `master` usually catches up with `x-merge`.
+it is the snapshot of the latest commits (including the experimental
+ones) on the repository. On a release, the `master` usually catches up
+with `x-merge`.
 
 As the name suggests the `x-merge` branch can be deleted, rebased and
-modified as the other experimental branches progress.
+modified as the other experimental branches progress. In fact the
+`x-merge` branch will be deleted as often as there is a
+snapshotting. This means the following:
+
+1. Prepare to ignore the `x-merge` branch in a cloned repository
+
+2. Never send a pull request to/from an x-merge branch. Chances are
+   that the x-merge branch you started out with has been deleted
+   and/or modified in between.
 
 [guidelines]: <http://www.haskell.org/haskellwiki/Programming_guidelines>
 [hlint]: <http://community.haskell.org/~ndm/hlint/>
