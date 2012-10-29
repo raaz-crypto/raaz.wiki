@@ -45,5 +45,27 @@ snapshotting. This means the following:
    that the x-merge branch you started out with has been deleted
    and/or modified in between.
 
+## The Travis build system.
+
+We now use the travis continuous build system. The travis build is
+entirely fired by the Makefile that exists in the root directory. You
+can try them out yourselves (before sending a pull request for
+example) by the following commands.
+
+
+```bash
+make install # this is what the travis install command runs
+make test    # this is what the travis script command runs
+
+```
+
+The current build status is indicated by the icon
+[![][travis-status]][travis-raaz]. Click on it to for details.
+
+[travis-status]: <https://secure.travis-ci.org/piyush-kurur/raaz.png> "Build status"
+
+[travis-raaz]: <https://secure.travis-ci.org/piyush-kurur/raaz>
+
+
 [guidelines]: <http://www.haskell.org/haskellwiki/Programming_guidelines>
 [hlint]: <http://community.haskell.org/~ndm/hlint/>
