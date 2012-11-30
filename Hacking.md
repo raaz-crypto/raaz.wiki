@@ -1,9 +1,39 @@
 # Hacking on Raaz
 
-## Code quality.
+## Sending pull requests.
 
-Have a look at the [Programming Guidelines on Haskell
-Wiki][guidelines]. Use tools like [hlint][hlint].
+Please send your pull requests to me
+(i.e. piyush.kurur@github.com). Please make sure of the following
+before sending pulls.
+
+1. Follow, as much as possible, the guidlines in [Programming
+   Guidelines on Haskell Wiki][guidelines]. Use tools like
+   [hlint][hlint].
+
+2. Make sure that your version compiles, and the tests succeeds. We
+   have a continuous build system set up at Travis so we would not
+   merge unless Travis build succeeds. However, it is good to try building
+   and testing it yourselves before sending the pull request. See the section
+   on travis build for more details
+
+3. Separate sematic patches (patches that add
+   feature/fixes a bug etc) from cosmetic patches (fixing
+   typos). Documentation changes (other than typos) need to be
+   considered as semantic patch as they alter the semantics (in the
+   human terms)
+
+4. For bug fixes against issues use fixes #issue-number in the commit
+   messages so that the issues is closed.
+
+5. Developement happens in the experimental branches. I (i.e. ppk)
+   usually put half baked idea on to the experimental branches so that
+   others can get to see what is happening. Most likely you would need
+   to send the patch to one of these experimental branches
+   (appropirately rebased). The execption is the branch `x-merge`
+   whose only purpose is to merge all the package branches so that one
+   can browse a coherant source on github. Do not ever send pull
+   requests to `x-merge`. For more details refer to the description of
+   Experimental branches and `x-merge`.
 
 ## Workflow for hacking on Raaz.
 
@@ -20,8 +50,8 @@ change/rebase -i it. Please use experimental branch for RFC's
 ## Experimental branch.
 
 To facilitate collaboration, you may create and publish an
-experimental branch on the github repository. By convention any branch
-that starts with the name "x-" will be treated experimental. An
+experimental branch on the github repository. By convention, any
+branch that starts with the name "x-" will be treated experimental. An
 experimental brach may be deleted, rebased, renamed or merged.
 However no rebasing/deleting should happen on the main branches.
 
