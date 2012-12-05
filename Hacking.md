@@ -3,7 +3,7 @@
 ## Sending pull requests.
 
 Please send your pull requests to me
-(i.e. piyush.kurur@github.com). Please make sure of the following
+(i.e. piyush-kurur  at github). Please make sure of the following
 before sending pulls.
 
 1. Follow, as much as possible, the guidlines in [Programming
