@@ -16,16 +16,27 @@ before sending pulls.
    and testing it yourselves before sending the pull request. See the section
    on travis build for more details
 
-3. Separate sematic patches (patches that add
+3. Make sure that there are no trailing newlines or blanks in the end
+   of the file. An easy way to ensure this is to enable the git hook
+   called pre-commit. If you are in the root directory of the
+   repository, the following command will do the trick. For more
+   information see
+   <http://git-scm.com/book/en/Customizing-Git-Git-Hooks>
+
+```bash
+mv .git/hooks/pre-commit.sample .git/hooks/pre-commit
+```
+   
+4. Separate sematic patches (patches that add
    feature/fixes a bug etc) from cosmetic patches (fixing
    typos). Documentation changes (other than typos) need to be
    considered as semantic patch as they alter the semantics (in the
    human terms)
 
-4. For bug fixes against issues use fixes #issue-number in the commit
+5. For bug fixes against issues use fixes #issue-number in the commit
    messages so that the issues is closed.
 
-5. Developement happens in the experimental branches. I (i.e. ppk)
+6. Developement happens in the experimental branches. I (i.e. ppk)
    usually put half baked idea on to the experimental branches so that
    others can get to see what is happening. Most likely you would need
    to send the patch to one of these experimental branches
