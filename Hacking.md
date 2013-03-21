@@ -68,8 +68,8 @@ example) by the following commands.
 
 
 ```bash
-make install # this is what the travis install command runs
-make test    # this is what the travis script command runs
+make travis-install # this is what the travis install command runs
+make travis-tests   # this is what the travis script command runs
 
 ```
 
