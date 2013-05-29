@@ -23,14 +23,14 @@ before sending pulls.
    information see
    <http://git-scm.com/book/en/Customizing-Git-Git-Hooks>
 
-      mv .git/hooks/pre-commit.sample .git/hooks/pre-commit
+         mv .git/hooks/pre-commit.sample .git/hooks/pre-commit
 
 4. Make sure that all lines end with `\n` instead of `\r\n`. In case
    you are using windows, please consider setting `core.autocrlf`
    true. The suggested settings for a windows user are
 
-     git config core.autocrlf true
-     git config core.safecrlf warn
+        git config core.autocrlf true
+        git config core.safecrlf warn
 
 5. Separate sematic patches (patches that add
    feature/fixes a bug etc) from cosmetic patches (fixing
