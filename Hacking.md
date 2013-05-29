@@ -23,20 +23,25 @@ before sending pulls.
    information see
    <http://git-scm.com/book/en/Customizing-Git-Git-Hooks>
 
-```bash
-mv .git/hooks/pre-commit.sample .git/hooks/pre-commit
-```
-   
-4. Separate sematic patches (patches that add
+      mv .git/hooks/pre-commit.sample .git/hooks/pre-commit
+
+4. Make sure that all lines end with `\n` instead of `\r\n`. In case
+   you are using windows, please consider setting `core.autocrlf`
+   true. The suggested settings for a windows user are
+
+     git config core.autocrlf true
+     git config core.safecrlf warn
+
+5. Separate sematic patches (patches that add
    feature/fixes a bug etc) from cosmetic patches (fixing
    typos). Documentation changes (other than typos) need to be
    considered as semantic patch as they alter the semantics (in the
    human terms)
 
-5. For bug fixes against issues use fixes #issue-number in the commit
+6. For bug fixes against issues use fixes #issue-number in the commit
    messages so that the issues is closed.
 
-6. From time to time I (i.e. ppk) might push experimental branches to
+7. From time to time I (i.e. ppk) might push experimental branches to
    the main repository. These are usually half baked idea and might be
    deleted in a future event. While you can send collaborate on the
    experimental branch be aware that the branch might get rebased
