@@ -1,7 +1,7 @@
 # Source code
 1. Download
    - No stable release yet.
-   - Latest snap shot download in [tar.gz][x-merge-tgz] or [zip][x-merge-zip]
+   - Latest snap shot download in [tar.gz][master-tgz] or [zip][master-zip]
 2. Browse the source from our [github repository][repo]
 3. Report bugs to our [issue tracker][issues]
 4. Travis continuous build status [![Current Status][travis-status]][travis-raaz].
@@ -23,5 +23,5 @@
 
 [repo]: <http://github.com/piyush-kurur/raaz>
 
-[x-merge-tgz]: <https://github.com/piyush-kurur/raaz/archive/x-merge.tar.gz>
-[x-merge-zip]: <https://github.com/piyush-kurur/raaz/archive/x-merge.zip>
+[master-tgz]: <https://github.com/piyush-kurur/raaz/archive/master.tar.gz>
+[master-zip]: <https://github.com/piyush-kurur/raaz/archive/master.zip>
