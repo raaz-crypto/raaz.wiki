@@ -78,15 +78,19 @@ rebasing/deleting should happen on the main branches.
 
 We now use the travis continuous build system. The travis build is
 entirely fired by the Makefile that exists in the root directory. You
-can try them out yourselves (before sending a pull request for
-example) by the following commands.
+must at least try the following commands before sending pull request.
 
 
 ```bash
-make travis-install # this is what the travis install command runs
-make travis-tests   # this is what the travis script command runs
+make install # this is what the travis install command runs
+make tests   # this is what the travis script command runs
 
 ```
+
+The install assumes a clean (i.e a .cabal directory where none of the
+raaz packages are installed. If you one of your install installed only
+few of the packages, make sure to run `make clean` before the next
+install.
 
 The current build status is indicated by the icon
 [![][travis-status]][travis-raaz]. Click on it to for details.
