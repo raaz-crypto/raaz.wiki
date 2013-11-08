@@ -6,6 +6,10 @@
 3. Report bugs to our [issue tracker][issues]
 4. Travis continuous build status [![Current Status][travis-status]][travis-raaz].
 
+# Blog posts on Raaz
+
+1. [Piyush's blog](http://cse.iitk.ac.in/users/ppk/posts/tags/Raaz.html)
+
 # Getting involved.
 
 1. [[Hackers wiki|Hacking]]
