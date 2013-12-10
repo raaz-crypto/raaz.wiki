@@ -22,15 +22,15 @@ before sending pulls.
 
 2. Make sure that your version compiles, and the tests succeeds. We
    have a continuous build system set up at Travis so we would not
-   merge unless Travis build succeeds. However, it is good to try building
-   and testing it yourselves before sending the pull request. See the section
-   on travis build for more details
+   merge unless Travis build succeeds. However, it is good to try
+   building and testing it yourselves before sending the pull
+   request. See the section on travis build for more details
 
-3. Make sure that there are no trailing newlines or blanks in the end
-   of the file. An easy way to ensure this is to enable the git hook
-   called pre-commit. If you are in the root directory of the
-   repository, the following command will do the trick. For more
-   information see
+3. Make sure that there are no trailing blanks at the end of lines and
+   string of newlines at the end of the file. An easy way to ensure
+   this is to enable the git hook called pre-commit. If you are in the
+   root directory of the repository, the following command will do the
+   trick. For more information see
    <http://git-scm.com/book/en/Customizing-Git-Git-Hooks>
 
          mv .git/hooks/pre-commit.sample .git/hooks/pre-commit
@@ -53,9 +53,10 @@ before sending pulls.
 
 7. From time to time I (i.e. ppk) might push experimental branches to
    the main repository. These are usually half baked idea and might be
-   deleted in a future event. While you can send collaborate on the
-   experimental branch be aware that the branch might get rebased
-   and/or deleted if the experiment was a disaster.
+   deleted in a future event. While you can collaborate by sending
+   pull requests on the experimental branches, be aware that the
+   branch might get rebased and/or deleted if the experiment was a
+   disaster.
 
 ## Workflow for hacking on Raaz.
 
@@ -88,9 +89,9 @@ make tests   # this is what the travis script command runs
 ```
 
 The install assumes a clean (i.e a .cabal directory where none of the
-raaz packages are installed. If you one of your install installed only
-few of the packages, make sure to run `make clean` before the next
-install.
+raaz packages are installed. If one of your install failed midway and
+only a few of the packages got installed, make sure to run `make
+clean` before the next install.
 
 The current build status is indicated by the icon
 [![][travis-status]][travis-raaz]. Click on it to for details.
