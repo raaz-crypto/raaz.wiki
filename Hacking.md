@@ -9,16 +9,19 @@ before sending pulls.
 1. Follow, as much as possible, the guidlines in [Programming
    Guidelines on Haskell Wiki][guidelines]. Use tools like
    [hlint][hlint].
-   
+
 2. By default emacs uses the GNU style of indentation for C code. I
    (piyush-kurur) really cannot stand this style. Please use the linux
    kernel style. Here is the relevant portion of my `.emacs`
-   
+
          ;; C coding style
          ;;
          (setq c-default-style "linux"
                c-basic-offset 4)
 
+   For vim users set the following in the `vimrc`
+
+         set tabstop=4 shiftwidth=4 expandtab
 
 2. Make sure that your version compiles, and the tests succeeds. We
    have a continuous build system set up at Travis so we would not
