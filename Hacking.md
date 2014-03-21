@@ -82,20 +82,33 @@ rebasing/deleting should happen on the main branches.
 
 We now use the [travis] continuous build system. The
 [travis build][travis-raaz] is entirely fired by the `Makefile` that
-exists in the root directory. You must at least try the following
-commands before sending pull request.
+exists in the root directory. The travis build starts by making a
+local repo with all raaz packages in the directory `local-repo` of the
+repository. For the build to work, your cabal config should contain
+the following configuration line
+
+```bash
+$ cat ~/.cabal.config
+...
+local-repo: /path/to/raaz/local-repo
+...
+```
+
+If you are using [hsenv] or some such virtual environment update the
+appropriate cabal config file.  The build target make install should
+then install all the raaz packages from the `/path/to/raaz/local-repo`
+and if need the dependencies.
 
 
 ```bash
+# set up the appropriate local-repo directory
 make install # this is what the travis install command runs
 make tests   # this is what the travis script command runs
 
 ```
 
-The install assumes a clean (i.e a .cabal directory where none of the
-raaz packages are installed. If one of your install failed midway and
-only a few of the packages got installed, make sure to run `make
-clean` before the next install.
+The command `make clean` will remove all installed raaz packages and
+clean up the local-repo.
 
 The current build status is indicated by the icon
 [![][travis-status]][travis-raaz]. Click on it to for details.
