@@ -80,9 +80,10 @@ rebasing/deleting should happen on the main branches.
 
 ## The Travis build system.
 
-We now use the travis continuous build system. The travis build is
-entirely fired by the Makefile that exists in the root directory. You
-must at least try the following commands before sending pull request.
+We now use the [travis] continuous build system. The
+[travis build][travis-raaz] is entirely fired by the `Makefile` that
+exists in the root directory. You must at least try the following
+commands before sending pull request.
 
 
 ```bash
@@ -106,3 +107,5 @@ The current build status is indicated by the icon
 
 [guidelines]: <http://www.haskell.org/haskellwiki/Programming_guidelines>
 [hlint]: <http://community.haskell.org/~ndm/hlint/>
+
+[travis]: <https://travis-ci.org/>
