@@ -122,3 +122,4 @@ The current build status is indicated by the icon
 [hlint]: <http://community.haskell.org/~ndm/hlint/>
 
 [travis]: <https://travis-ci.org/>
+[hsenv]: <https://github.com/Paczesiowa/hsenv>
