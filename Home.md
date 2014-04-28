@@ -14,7 +14,7 @@
 
 1. [[Hackers wiki|Hacking]]
 2. [Mailing list for developers][mailing-list]
-
+3. IRC: irc.freenode.net, channel:#haskell-raaz
 
 
 [travis-status]: <https://travis-ci.org/piyush-kurur/raaz.png> "Build status"
