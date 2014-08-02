@@ -17,15 +17,15 @@
 3. IRC: irc.freenode.net, channel:#haskell-raaz
 
 
-[travis-status]: <https://travis-ci.org/piyush-kurur/raaz.png> "Build status"
+[travis-status]: <https://travis-ci.org/raaz-crypto/raaz.png> "Build status"
 
-[travis-raaz]: <https://travis-ci.org/piyush-kurur/raaz>
+[travis-raaz]: <https://travis-ci.org/raaz-crypto/raaz>
 
 
-[issues]: <https://github.com/piyush-kurur/raaz/issues>
+[issues]: <https://github.com/raaz-crypto/raaz/issues>
 [mailing-list]: <https://groups.google.com/forum/#!forum/hraaz>
 
-[repo]: <http://github.com/piyush-kurur/raaz>
+[repo]: <http://github.com/raaz-crypto/raaz>
 
-[master-tgz]: <https://github.com/piyush-kurur/raaz/archive/master.tar.gz>
-[master-zip]: <https://github.com/piyush-kurur/raaz/archive/master.zip>
+[master-tgz]: <https://github.com/raaz-crypto/raaz/archive/master.tar.gz>
+[master-zip]: <https://github.com/raaz-crypto/raaz/archive/master.zip>
