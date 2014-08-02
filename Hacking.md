@@ -93,9 +93,9 @@ The command `make clean` will remove all installed raaz packages.
 The current build status is indicated by the icon
 [![][travis-status]][travis-raaz]. Click on it to for details.
 
-[travis-status]: <https://travis-ci.org/piyush-kurur/raaz.png> "Build status"
+[travis-status]: <https://travis-ci.org/raaz-crypto/raaz.png> "Build status"
 
-[travis-raaz]: <https://travis-ci.org/piyush-kurur/raaz>
+[travis-raaz]: <https://travis-ci.org/raaz-crypto/raaz>
 
 
 [guidelines]: <http://www.haskell.org/haskellwiki/Programming_guidelines>
