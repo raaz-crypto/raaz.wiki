@@ -36,9 +36,6 @@
         git config core.autocrlf true
         git config core.safecrlf warn
 
-
-[![][travis-status]][travis-raaz]. Click on it to for details.
-
 [travis-status]: <https://travis-ci.org/raaz-crypto/raaz.png> "Build status"
 
 [travis-raaz]: <https://travis-ci.org/raaz-crypto/raaz>

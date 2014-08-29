@@ -45,9 +45,6 @@ with the name "x-" will be treated experimental. An experimental
 branch may be deleted, rebased, renamed or merged.  However no
 rebasing/deleting should happen on the main branches.
 
-
-[![][travis-status]][travis-raaz]. Click on it to for details.
-
 [travis-status]: <https://travis-ci.org/raaz-crypto/raaz.png> "Build status"
 
 [travis-raaz]: <https://travis-ci.org/raaz-crypto/raaz>
