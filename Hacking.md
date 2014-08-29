@@ -23,13 +23,13 @@ before sending pulls.
 
          set tabstop=4 shiftwidth=4 expandtab
 
-2. Make sure that your version compiles, and the tests succeeds. We
+3. Make sure that your version compiles, and the tests succeeds. We
    have a continuous build system set up at Travis so we would not
    merge unless Travis build succeeds. However, it is good to try
    building and testing it yourselves before sending the pull
    request. See the section on travis build for more details
 
-3. Make sure that there are no trailing blanks at the end of lines and
+4. Make sure that there are no trailing blanks at the end of lines and
    string of newlines at the end of the file. An easy way to ensure
    this is to enable the git hook called pre-commit. If you are in the
    root directory of the repository, the following command will do the
@@ -38,23 +38,23 @@ before sending pulls.
 
          mv .git/hooks/pre-commit.sample .git/hooks/pre-commit
 
-4. Make sure that all lines end with `\n` instead of `\r\n`. In case
+5. Make sure that all lines end with `\n` instead of `\r\n`. In case
    you are using windows, please consider setting `core.autocrlf`
    true. The suggested settings for a windows user are
 
         git config core.autocrlf true
         git config core.safecrlf warn
 
-5. Separate sematic patches (patches that add
+6. Separate sematic patches (patches that add
    feature/fixes a bug etc) from cosmetic patches (fixing
    typos). Documentation changes (other than typos) need to be
    considered as semantic patch as they alter the semantics (in the
    human terms)
 
-6. For bug fixes against issues use fixes #issue-number in the commit
+7. For bug fixes against issues use fixes #issue-number in the commit
    messages so that the issues is closed.
 
-7. From time to time I (i.e. ppk) might push experimental branches to
+8. From time to time I (i.e. ppk) might push experimental branches to
    the main repository. These are usually half baked idea and might be
    deleted in a future event. While you can collaborate by sending
    pull requests on the experimental branches, be aware that the
