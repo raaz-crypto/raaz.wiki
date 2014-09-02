@@ -13,11 +13,11 @@ setting each playing a slightly different role.
 We now use the [travis] continuous build system. The main purpose of
 this build system is to ensure that no programming error creeps in to
 pull requests or merges. This is the first line of defence against
-bugs. Normally we *do not* merge any pull request that fails the
+bugs. Normally, we *do not* merge any pull request that fails the
 travis tests. However, in very special cases where the problem is
 somehow unique to the travis system, we might accept pull requests
-that fails travis. Therefore, it is always got to run these tests on
-your local machine before anything else.
+despite failing travis. Therefore, it is always good to run these
+tests on your local machine before anything else.
 
 As in any travis build system the `.travis.yml` file controls the
 build. However, the actual building is done by the
@@ -43,8 +43,6 @@ us confidence that the package will play well with whatever haskell
 environment that comes with the distro.
 
 We are in the process of setting up such a service.
-
-
 
 [travis-status]: <https://travis-ci.org/raaz-crypto/raaz.png> "Build status"
 
