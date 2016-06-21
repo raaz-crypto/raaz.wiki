@@ -1,6 +1,6 @@
 # Source code
-1. Download
-   - No stable release yet.
+1. Releases
+   - [0.0.1][v0.0.1]
    - Latest snap shot download in [tar.gz][master-tgz] or [zip][master-zip]
 2. Browse the source from our [github repository][repo]
 3. Report bugs to our [issue tracker][issues]
@@ -17,6 +17,7 @@
 3. IRC: irc.freenode.net, channel:#haskell-raaz
 
 
+[v0.0.1]: <https://github.com/raaz-crypto/raaz/releases/tag/v0.0.1>
 [travis-status]: <https://travis-ci.org/raaz-crypto/raaz.png> "Build status"
 
 [travis-raaz]: <https://travis-ci.org/raaz-crypto/raaz>
