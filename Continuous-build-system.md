@@ -34,7 +34,7 @@ ghc --make scripts/travis-build.hs -o travis
 
 ## The OpenSuse build services.
 
-Opensuse provides build services (http://build.opnsuse.org) to build
+Opensuse provides build services (https://build.opensuse.org) to build
 across multiple distros and processor architectures. The facility to
 build across multiple architectures is particularly important for a
 cryptographic library because we need to test the endian safety of the
