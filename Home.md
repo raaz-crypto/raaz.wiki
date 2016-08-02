@@ -1,6 +1,7 @@
 # Source code
 1. Releases
    - [0.0.1][v0.0.1]
+   - [0.0.2](https://github.com/raaz-crypto/raaz/releases/tag/v0.0.2)
    - Latest snap shot download in [tar.gz][master-tgz] or [zip][master-zip]
 2. Browse the source from our [github repository][repo]
 3. Report bugs to our [issue tracker][issues]
